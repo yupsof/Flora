@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Каталог квітів | Flora</title>
+<meta name="description" content="Квітковий салон Flora: букети, композиції, кімнатні рослини, оформлення свят і доставка.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="index.html"><img src="img/logo.svg" alt="">Flora</a>
+<button class="menu-btn" type="button" aria-expanded="false">Меню</button>
+<nav aria-label="Головне меню"><ul><li><a href="index.html">Головна</a></li><li><a href="catalog.html" aria-current="page">Каталог</a></li><li><a href="services.html">Послуги та доставка</a></li><li><a href="about.html">Про нас</a></li><li><a href="contacts.html">Контакти</a></li></ul></nav>
+<form class="search" action="catalog.html" role="search"><input type="search" id="q" name="q" placeholder="Пошук квітів" aria-label="Пошук у каталозі"><button class="btn">Знайти</button></form>
+</div></header>
+<div class="page-title"><div class="wrap"><h1>Каталог</h1><p>Букети, композиції та кімнатні рослини. Натисніть на зображення, щоб збільшити його.</p></div></div>
+<div class="wrap layout">
+<main>
+<section>
+<form class="filters" id="filters">
+<label>Розділ<select id="type"><option value="">Усі</option><option value="bouquet">Букети</option><option value="composition">Композиції</option><option value="plant">Рослини</option></select></label>
+<label>Привід<select id="occasion"><option value="">Будь-який</option><option value="birthday">День народження</option><option value="love">Освідчення, річниця</option><option value="wedding">Весілля</option><option value="spring">Весняні свята</option><option value="home">Для дому та офісу</option></select></label>
+<label>Ціна<select id="price"><option value="">Будь-яка</option><option value="800">до 800 грн</option><option value="1300">до 1300 грн</option><option value="2000">до 2000 грн</option></select></label>
+<button class="btn light" type="reset">Скинути</button>
+</form>
+<p id="count" aria-live="polite"></p>
+<div class="grid"><article class="card" data-type="bouquet" data-occasion="birthday love" data-price="950">
+<button class="pic" type="button" aria-label="Збільшити: Букет «Ніжність»"><img src="img/b1.svg" alt="Букет «Ніжність»" width="400" height="400"></button>
+<div><h3>Букет «Ніжність»</h3><p>Рожеві троянди та ромашки в кремовому папері.</p><div class="row"><span class="price">950 грн</span><a class="btn" href="contacts.html?item=b1">Замовити</a></div></div>
+</article><article class="card" data-type="bouquet" data-occasion="birthday spring" data-price="780">
+<button class="pic" type="button" aria-label="Збільшити: Тюльпани «Весна»"><img src="img/b2.svg" alt="Тюльпани «Весна»" width="400" height="400"></button>
+<div><h3>Тюльпани «Весна»</h3><p>Тюльпани персикових і рожевих відтінків.</p><div class="row"><span class="price">780 грн</span><a class="btn" href="contacts.html?item=b2">Замовити</a></div></div>
+</article><article class="card" data-type="bouquet" data-occasion="love wedding" data-price="1600">
+<button class="pic" type="button" aria-label="Збільшити: Червоні троянди"><img src="img/b3.svg" alt="Червоні троянди" width="400" height="400"></button>
+<div><h3>Червоні троянди</h3><p>Класичний букет для освідчення чи річниці.</p><div class="row"><span class="price">1600 грн</span><a class="btn" href="contacts.html?item=b3">Замовити</a></div></div>
+</article><article class="card" data-type="bouquet" data-occasion="birthday" data-price="620">
+<button class="pic" type="button" aria-label="Збільшити: Ромашкове поле"><img src="img/b4.svg" alt="Ромашкове поле" width="400" height="400"></button>
+<div><h3>Ромашкове поле</h3><p>Легкий букет із ромашок різних кольорів.</p><div class="row"><span class="price">620 грн</span><a class="btn" href="contacts.html?item=b4">Замовити</a></div></div>
+</article><article class="card" data-type="composition" data-occasion="birthday wedding" data-price="1850">
+<button class="pic" type="button" aria-label="Збільшити: Кошик «Персиковий сад»"><img src="img/c1.svg" alt="Кошик «Персиковий сад»" width="400" height="400"></button>
+<div><h3>Кошик «Персиковий сад»</h3><p>Троянди й ромашки у плетеному кошику.</p><div class="row"><span class="price">1850 грн</span><a class="btn" href="contacts.html?item=c1">Замовити</a></div></div>
+</article><article class="card" data-type="composition" data-occasion="love birthday" data-price="1400">
+<button class="pic" type="button" aria-label="Збільшити: Коробка «Пудрова»"><img src="img/c2.svg" alt="Коробка «Пудрова»" width="400" height="400"></button>
+<div><h3>Коробка «Пудрова»</h3><p>Троянди в капелюшній коробці.</p><div class="row"><span class="price">1400 грн</span><a class="btn" href="contacts.html?item=c2">Замовити</a></div></div>
+</article><article class="card" data-type="composition" data-occasion="spring birthday" data-price="1250">
+<button class="pic" type="button" aria-label="Збільшити: Композиція «Лаванда»"><img src="img/c3.svg" alt="Композиція «Лаванда»" width="400" height="400"></button>
+<div><h3>Композиція «Лаванда»</h3><p>Бузкові троянди, тюльпани та ромашки.</p><div class="row"><span class="price">1250 грн</span><a class="btn" href="contacts.html?item=c3">Замовити</a></div></div>
+</article><article class="card" data-type="plant" data-occasion="birthday home" data-price="690">
+<button class="pic" type="button" aria-label="Збільшити: Орхідея фаленопсис"><img src="img/p1.svg" alt="Орхідея фаленопсис" width="400" height="400"></button>
+<div><h3>Орхідея фаленопсис</h3><p>Квітне кілька місяців, любить розсіяне світло.</p><div class="row"><span class="price">690 грн</span><a class="btn" href="contacts.html?item=p1">Замовити</a></div></div>
+</article><article class="card" data-type="plant" data-occasion="home" data-price="850">
+<button class="pic" type="button" aria-label="Збільшити: Монстера"><img src="img/p2.svg" alt="Монстера" width="400" height="400"></button>
+<div><h3>Монстера</h3><p>Велика декоративна рослина для дому чи офісу.</p><div class="row"><span class="price">850 грн</span><a class="btn" href="contacts.html?item=p2">Замовити</a></div></div>
+</article><article class="card" data-type="plant" data-occasion="home" data-price="480">
+<button class="pic" type="button" aria-label="Збільшити: Набір сукулентів"><img src="img/p3.svg" alt="Набір сукулентів" width="400" height="400"></button>
+<div><h3>Набір сукулентів</h3><p>Три невибагливі рослини в одному кашпо.</p><div class="row"><span class="price">480 грн</span><a class="btn" href="contacts.html?item=p3">Замовити</a></div></div>
+</article></div>
+</section>
+</main>
+<aside aria-label="Новинки та анонси">
+<h2>Новинки</h2>
+<h3>Зимові композиції</h3><p>З 1 грудня: букети з хвоєю, бавовною та червоними трояндами.</p>
+<h3>Різдвяні вінки</h3><p>Приймаємо попередні замовлення до 18 грудня.</p>
+<h3>Анонс</h3><p>Незабаром майстер-клас зі складання святкової композиції.</p>
+<p><a href="contacts.html">Записатися або замовити</a></p>
+</aside>
+</div>
+<footer>
+<div class="wrap">
+<div><h3>Flora</h3><p>Квіти для ваших особливих моментів.</p></div>
+<div><h3>Контакти</h3><p>вул. Квіткова, 1<br>+38 (000) 000-00-00<br>Щодня 9:00–20:00</p></div>
+<div><h3>Розділи</h3><p><a href="catalog.html">Каталог</a><br><a href="services.html">Послуги та доставка</a><br><a href="about.html">Про нас</a><br><a href="contacts.html">Контакти</a></p></div>
+<div><h3>Ми в соцмережах</h3><p>Instagram: @flora (приклад)<br>Facebook: Flora (приклад)</p><p id="counter">Ваших відвідувань: <span id="visits">1</span></p></div>
+<p class="note">Навчальний проєкт. Назва, адреса, телефон, ціни та новини умовні.</p>
+</div>
+</footer>
+<button class="btn up" type="button" hidden>Вгору</button>
+<dialog id="viewer"><img src="img/b1.svg" alt=""><p></p><form method="dialog"><button class="btn">Закрити</button></form></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
